@@ -2,7 +2,7 @@
 
 Connect Claude to your [OnlyStack](https://onlystack.com) agency workspace. Ask about your creators, earnings, chats, fans and team, and change settings if you allow it. It never sends a message to a fan and never makes a post.
 
-This repo holds the Claude plugin: the connection and three skills. The MCP server itself is hosted by OnlyStack at `https://mcp.onlystack.com/mcp`.
+This repo holds the Claude plugin: the connection and one skill. The MCP server itself is hosted by OnlyStack at `https://mcp.onlystack.com/mcp`.
 
 ## What you need
 
@@ -30,22 +30,20 @@ Restart Claude Code, open `/mcp`, choose `onlystack` and sign in.
 
 Either way, OnlyStack opens a **Connect** page. Check what Claude will be able to do and press **Allow**.
 
-## Skills in the plugin
+## The skill in the plugin
 
 | Skill | What it does |
 |---|---|
-| `set-up-creator` | Sets up AI Chat for one of your creators from a brief, notes or screenshots of an older tool: persona, prices, scripts, alerts and the Vault. You approve the settings and scripts before they are saved |
 | `agency-report` | A report for your agency or one creator: what fans paid, by source, the change, and what needs a person now |
-| `ai-chat-check` | Finds what holds a creator's AI Chat back and suggests specific changes |
 
-Ask in your own words, or run one in Claude Code, for example `/onlystack:set-up-creator`. The skills come with the plugin, not with the address alone.
+Ask in your own words, or run `/onlystack:agency-report` in Claude Code. The skill only reads. It comes with the plugin, not with the address alone.
 
 ## Things to ask
 
 - "Which creators earned the most this week?"
 - "Which of my creators are disconnected right now?"
-- "Show me this creator's AI Chat settings and explain what each one does."
-- "Add a day off to this creator's AI Chat calendar for Friday."
+- "How many chats are waiting for an answer?"
+- "Which tasks are still open?"
 
 ## What it can reach
 
@@ -58,7 +56,7 @@ Ask in your own words, or run one in Claude Code, for example `/onlystack:set-up
 
 Many changes come back as a preview first and are made only when you agree. Some run at once, such as adding a task or a fan note. The [tools reference](https://docs.onlystack.com/assistant/reference/mcp-tools/) says which.
 
-No tool sends a message or a mass message, makes a post, or switches AI Chat on or off.
+No tool sends a message or a mass message, makes a post, or switches AI Chat on or off. AI Chat is OnlyStack's own feature that answers fans automatically. If you allow changes, this connection can change its settings and scripts, and so what it writes to fans.
 
 ## Your data
 
