@@ -1,0 +1,12 @@
+{
+  "name": "onlystack-mcp",
+  "owner": { "name": "OnlyStack", "url": "https://onlystack.com" },
+  "description": "The OnlyStack plugin for Claude.",
+  "plugins": [
+    {
+      "name": "onlystack",
+      "source": "./",
+      "description": "Connect Claude to your OnlyStack agency workspace."
+    }
+  ]
+}
