@@ -22,8 +22,8 @@ Use the tools of the `onlystack` MCP server. If they are missing, ask the user t
 ## 1. Find the creator and what is missing
 
 1. `list_creators` gives the `ofAccountId`. For a Telegram or Fanvue creator, `platform_creators` gives a `settingsId`: pass it as `ofAccountId` to the settings, scripts and alerts tools only. MYM creators have no AI Chat. If several creators fit, ask which one.
-2. `creator_cards` shows an OnlyFans creator's plan. AI Chat needs a Pro seat on that creator. Without one, say so before doing more work.
-3. Read what is there: `agent_settings` for `configuration` and for `sales`, `scripts`, `alerts`, and for an OnlyFans creator `agency_defaults` with their id and `vault_status`.
+2. `creator_cards` shows the plan of a creator from `list_creators`. AI Chat needs a Pro seat on that creator. Without one, say so before doing more work.
+3. Read what is there: `agent_settings` for `configuration` and for `sales`, `scripts`, `alerts`, and for a creator from `list_creators` also `agency_defaults` with their id and `vault_status`.
 4. Tell the user in a few lines what is already set and what is missing. Keep what they saved unless they ask to change it.
 
 ## 2. Collect what you need
@@ -61,7 +61,7 @@ Read `scripts` before `propose_script`. One script per call, and always the whol
 
 To switch scripts on, when the user asks: `set_scripts_on`. Tell them first that switching on the welcome script switches off the "Welcome new fans+" automation, so no fan gets two first messages.
 
-## 5. Vault (OnlyFans)
+## 5. Vault (creators from `list_creators`)
 
 The AI sells only pieces that have been described. `vault_status` with the `folderId` they sell from (`of_vault_lists` lists folders) says how many are left. After a yes, `describe_vault` with `mode` "folder". It can take a long time, so never promise when it ends. If it is over the size limit, the user asks OnlyStack support.
 
@@ -76,6 +76,6 @@ Read the settings and scripts again and compare them with what the user approved
 
 - What is set up, and what is switched on.
 - What is still missing, still running or unclear.
-- The next step, for the user: open **Test** in AI Chat in the desktop app (OnlyFans creators) to write as a fan, then switch AI Chat on from the **Dashboard**. It starts messaging real fans, so they should read the setup first.
+- The next step, for the user: open **Test** in AI Chat in the desktop app (creators from `list_creators`) to write as a fan, then switch AI Chat on from the **Dashboard**. It starts messaging real fans, so they should read the setup first.
 
 Guide: https://docs.onlystack.com/ai-chat/how-to/turn-on-ai-chat/

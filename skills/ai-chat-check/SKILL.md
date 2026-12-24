@@ -17,7 +17,7 @@ Look first, suggest second, change only what the user agrees to. Use the tools o
 6. `vault_status`: how many pieces are described. The AI sells only described pieces.
 7. `agency_defaults` with the `ofAccountId`: pages in `toConfirm` stop AI Chat from being switched on.
 
-For a Telegram or Fanvue creator, use the `settingsId` from `platform_creators` with the settings, scripts and alerts tools. The other tools above are for OnlyFans creators.
+For a Telegram or Fanvue creator, use the `settingsId` from `platform_creators` with the settings, scripts and alerts tools. The other tools above are for creators from `list_creators`.
 
 ## 2. Say what you found
 

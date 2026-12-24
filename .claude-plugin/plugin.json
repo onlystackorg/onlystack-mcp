@@ -2,7 +2,7 @@
   "name": "onlystack",
   "displayName": "OnlyStack",
   "description": "Connect Claude to your OnlyStack agency workspace: read creators, earnings, chats and fans, and change settings if you allow it. Never sends a message or posts.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": { "name": "OnlyStack", "url": "https://onlystack.com" },
   "homepage": "https://docs.onlystack.com/assistant/concepts/mcp-overview/",
   "repository": "https://github.com/onlystackorg/onlystack-mcp",

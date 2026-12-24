@@ -51,7 +51,7 @@ Ask in your own words, or run one in Claude Code, for example `/onlystack:set-up
 
 | Permission | Can you leave it out? |
 |---|---|
-| Read your connected OnlyFans accounts: chats, subscribers, earnings, posts and statistics | No |
+| Read your connected creator accounts: chats, subscribers, earnings, posts and statistics | No |
 | Read your OnlyStack account: creators, team and settings | No |
 | Read your Telegram, Fanvue and MYM creators | Yes |
 | Change your OnlyStack settings: AI Chat setup, scripts, automations, alerts, the calendar, tasks and your team | Yes |
